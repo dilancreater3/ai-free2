@@ -1,8 +1,7 @@
 {
-  "name": "ai-free-gemini-script-generator",
-  "version": "0.3.0",
+  "name": "ai-free-gemini-fallback",
+  "version": "0.4.0",
   "private": true,
-  "description": "AI Free bilingual video script generator with server-side Gemini integration",
   "engines": {
     "node": ">=20"
   }
